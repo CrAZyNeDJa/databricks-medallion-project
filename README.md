@@ -31,7 +31,7 @@ Each table is loaded with an upsert:
 
 Running the notebook again does not create duplicate rows.
 
-## Notebooks
+## Notebooks (in the notebooks folder)
 
 | Notebook | Purpose |
 |---|---|
